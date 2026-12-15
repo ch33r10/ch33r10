@@ -29,6 +29,7 @@
 
 ## Selected Talks
 
+- FS-ISAC Fall Summit - The Chollima Files: A DPRK Case Study - Co-Speaker with Benjamin Padgitt - 2026
 - BSidesSF - Keynote - The Expanding Universe of Cyber Threats - 2023
 - H-ISAC Cyber Threat Intel Program Development Working Group - CTI Program Development Workshop - 2022
 - MindTheSec - Keynote - SuperCharge Your Purple Team Exercises with Threat Intelligence - 2021
@@ -41,15 +42,16 @@
 ## Community Leadership
 
 - Blue Team Con - Speaker Coordinator - 2025 to Present
-- Georgia Tech Cybersecurity Policy Program - Student Mentor - 2024 to Present
+- CactusCon CFP Advisory Board - 2019 to Present
 
 <details><summary>Highlighted Former Leadership Roles</summary>
-
+ 
+- Georgia Tech Cybersecurity Policy Program - Student Mentor - 2024 to 2026
 - DEF CON Blue Team Village Staff Lead - 2020 to 2025
 - H-ISAC Cyber Threat Intel Program Development Working Group Chair - January 2023 to June 2023
 - H-ISAC Threat Intelligence Committee Member - August 2022 to June 2023
 - SANS EMEA CyberThreat Summit Advisory Board - 2019 to 2025
-- CactusCon CFP Advisory Board - 2019 to 2025
+
 
 </DETAILS>
 
